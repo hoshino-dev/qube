@@ -6,7 +6,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/kantahoshino/qube/internal/registry"
+	"github.com/hoshino-dev/qube/internal/registry"
 )
 
 const EnvFile = ".qube/env"

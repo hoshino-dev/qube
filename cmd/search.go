@@ -3,7 +3,7 @@ package cmd
 import (
 	"fmt"
 
-	"github.com/kantahoshino/qube/internal/registry"
+	"github.com/hoshino-dev/qube/internal/registry"
 	"github.com/spf13/cobra"
 )
 

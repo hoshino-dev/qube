@@ -1,4 +1,4 @@
-module github.com/kantahoshino/qube
+module github.com/hoshino-dev/qube
 
 go 1.26.1
 

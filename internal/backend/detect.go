@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os/exec"
 
-	"github.com/kantahoshino/qube/internal/backend/docker"
+	"github.com/hoshino-dev/qube/internal/backend/docker"
 )
 
 func Detect() (Backend, error) {

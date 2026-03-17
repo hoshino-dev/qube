@@ -6,26 +6,26 @@ Isolated development environments per project. Declare packages in `qube.yaml`, 
 
 ### From GitHub Releases
 
-Download the latest binary from [Releases](https://github.com/kantahoshino/qube/releases) and place it in your PATH.
+Download the latest binary from [Releases](https://github.com/hoshino-dev/qube/releases) and place it in your PATH.
 
 ```bash
 # macOS (Apple Silicon)
-curl -Lo qube.tar.gz https://github.com/kantahoshino/qube/releases/latest/download/qube_darwin_arm64.tar.gz
+curl -Lo qube.tar.gz https://github.com/hoshino-dev/qube/releases/latest/download/qube_darwin_arm64.tar.gz
 tar xzf qube.tar.gz && mv qube /usr/local/bin/
 
 # macOS (Intel)
-curl -Lo qube.tar.gz https://github.com/kantahoshino/qube/releases/latest/download/qube_darwin_amd64.tar.gz
+curl -Lo qube.tar.gz https://github.com/hoshino-dev/qube/releases/latest/download/qube_darwin_amd64.tar.gz
 tar xzf qube.tar.gz && mv qube /usr/local/bin/
 
 # Linux (amd64)
-curl -Lo qube.tar.gz https://github.com/kantahoshino/qube/releases/latest/download/qube_linux_amd64.tar.gz
+curl -Lo qube.tar.gz https://github.com/hoshino-dev/qube/releases/latest/download/qube_linux_amd64.tar.gz
 tar xzf qube.tar.gz && mv qube /usr/local/bin/
 ```
 
 ### From source
 
 ```bash
-go install github.com/kantahoshino/qube@latest
+go install github.com/hoshino-dev/qube@latest
 ```
 
 ## Prerequisites

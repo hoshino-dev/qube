@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/kantahoshino/qube/internal/config"
+	"github.com/hoshino-dev/qube/internal/config"
 	"github.com/spf13/cobra"
 )
 

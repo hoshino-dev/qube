@@ -3,8 +3,8 @@ package cmd
 import (
 	"fmt"
 
-	"github.com/kantahoshino/qube/internal/backend"
-	"github.com/kantahoshino/qube/internal/config"
+	"github.com/hoshino-dev/qube/internal/backend"
+	"github.com/hoshino-dev/qube/internal/config"
 	"github.com/spf13/cobra"
 )
 

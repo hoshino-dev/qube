@@ -1,6 +1,6 @@
 package main
 
-import "github.com/kantahoshino/qube/cmd"
+import "github.com/hoshino-dev/qube/cmd"
 
 func main() {
 	cmd.Execute()

@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/kantahoshino/qube/internal/backend"
-	"github.com/kantahoshino/qube/internal/config"
-	"github.com/kantahoshino/qube/internal/env"
-	"github.com/kantahoshino/qube/internal/registry"
-	"github.com/kantahoshino/qube/internal/state"
+	"github.com/hoshino-dev/qube/internal/backend"
+	"github.com/hoshino-dev/qube/internal/config"
+	"github.com/hoshino-dev/qube/internal/env"
+	"github.com/hoshino-dev/qube/internal/registry"
+	"github.com/hoshino-dev/qube/internal/state"
 	"github.com/spf13/cobra"
 )
 
